@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>LinkedIn Deactivation Form</title>
+  <style>
+    body {
+      margin: 20px;
+      border: 2px solid black;
+      padding: 10px;
+    }
+
+    form {
+      background-color: antiquewhite;
+      padding: 10px;
+    }
+
+    h2 {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h2>Deactivation LinkedIn Account</h2>
+  <div>
+    <form action="#">
+      <label for="reason">Reason for leaving:</label><br>
+      <select id="reason" name="reason" required>
+        <option value="">-- Select --</option>
+        <option value="privacy">Privacy concerns</option>
+        <option value="emails">Too many emails</option>
+        <option value="better">Found a better platform</option>
+        <option value="notuseful">Not useful</option>
+        <option value="other">Other</option>
+      </select>
+      <br><br>
+
+      <label for="feedback">Additional feedback:</label><br>
+      <textarea id="feedback" name="feedback" placeholder="Share your thoughts..."></textarea>
+      <br><br>
+
+      <input type="checkbox" id="confirm" name="confirm" required>
+      <label for="confirm">I understand that deactivation will hide my profile & I’ll lose access to LinkedIn</label>
+      <br><br>
+
+      <input type="submit" value="Deactivate" style="background-color: rgb(222, 137, 97);">
+      <input type="reset" value="Cancel" style="background-color: rgb(230, 101, 230);">
+    </form>
+  </div>
+</body>
+</html>

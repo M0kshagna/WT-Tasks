@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Page</title>
+  <style>
+    fieldset {
+      margin: 5%;
+      border-radius: 10px;
+      background-color: lightblue;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    body {
+      text-align: center;
+      background: linear-gradient(to right, rgb(192,192,222), rgb(230,101,230));
+      font-family: Arial, sans-serif;
+    }
+
+    input[type="submit"] {
+      width: 200px;
+      background-color: black;
+      color: white;
+      border-radius: 20px;
+      padding: 5px;
+    }
+  </style>
+</head>
+<body>
+  <fieldset>
+    <h2>Login</h2>
+    <form action="login_process.html" method="post">
+      <label for="username">Username:</label><br>
+      <input type="text" id="username" name="username" required><br><br>
+
+      <label for="password">Password:</label><br>
+      <input type="password" id="password" name="password" required><br>
+
+      <a href="#" style="font-size: small; margin-left: 10

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Canvas 2D</title>
+</head>
+<body>
+
+    <h2>Scripting 2D Elements with Canvas</h2>
+
+    <canvas id="myCanvas" width="600" height="500" style="border: 2px solid black;"></canvas>
+
+    <script>
+        var canvas = document.getElementById("myCanvas");
+        var ctx = canvas.getContext("2d");
+
+        // Draw a filled circle
+        ctx.fillStyle = "blue";
+        ctx.beginPath();
+        ctx.arc(350, 120, 60, 0, 2 * Math.PI);
+        ctx.fill();
+        ctx.stroke();
+
+        // Draw a yellow line
+        ctx.beginPath();
+        ctx.moveTo(500, 300);
+        ctx.lineTo(100, 100);
+        ctx.strokeStyle = "yellow";
+        ctx.lineWidth = 4;
+        ctx.stroke();
+    </script>
+
+</body>
+</html>
